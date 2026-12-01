@@ -1,0 +1,8 @@
+Team# 106
+Team Email: s-ziad.ali@zewailcity.edu.eg
+
+Name                                   ID          Email
+Ziad Gamal Abd Elzaher Mohamed Nour    202508118   s-ziad.gamal@zewailcity.edu.eg
+Tony Youssry Mourice Youssry Zaki      202508592   s-tony.youssry@zewailcity.edu.eg
+Belal Tarek Mohamed Abdelaziz Halema   202508318   s-belal.abdelaziz@zewailcity.edu.eg
+Ziad Atef Mohammed Ali Saadallah       202510655   s-ziad.ali@zewailcity.edu.eg
